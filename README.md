@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm JK 👋
 
-<!--
-**JSinCW/JSinCW** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an M.S. Business Analytics student at California State University, East Bay with a background in commerce, finance, and data analytics.
 
-Here are some ideas to get you started:
+I enjoy using data to solve business problems, identify trends, build forecasts, and support decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+
+- **Languages:** Python, SQL, R
+- **Analytics & BI:** Excel, Tableau, Data Visualization, Statistical Analysis
+- **Methods:** Regression, Time-Series Forecasting, Predictive Modeling, Hypothesis Testing
+- **Data & Cloud:** AWS Redshift, Google BigQuery, Hadoop, Hive, Talend
+- **Business:** Financial Analysis, Financial Modeling, Dimensional Modeling
+
+## 📊 Featured Projects
+
+- AI & Data Science Job Market Analysis
+- U.S. Retail Sales Forecasting
+- Used-Car Price Prediction
+- UnitedHealth Group Financial Analysis
+- Global Happiness Analysis
+
+## 🎓 Education
+
+**M.S. Business Analytics (STEM)**  
+California State University, East Bay
+
+**Bachelor of Commerce (Honors)**  
+Ranked 1st in Graduating Class
+
+## 📫 Connect With Me
+
+- [LinkedIn] [www.linkedin.com/in/jasmeet-kaur-jk102002]
