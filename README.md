@@ -19,6 +19,7 @@ I enjoy using data to solve business problems, identify trends, build forecasts,
 - Used-Car Price Prediction
 - UnitedHealth Group Financial Analysis
 - Global Happiness Analysis
+- 5-Year Financial Statement Analysis
 
 ## 🎓 Education
 
